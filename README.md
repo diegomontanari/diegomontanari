@@ -15,10 +15,10 @@ Let's talk: [LinkedIn](https://www.linkedin.com/in/diego-montanari-b71772294/) �
 **[42 Common Core](https://github.com/diegomontanari/42-Common-Core)**: everything I built at 42 Roma, circle by circle, from a C library to a ray tracer.
 
 <table>
-<tr><td><b>Foundations</b></td><td><a href="https://github.com/diegomontanari/42-libft">libft</a> · <a href="https://github.com/diegomontanari/42-ft_printf">ft_printf</a> · <a href="https://github.com/diegomontanari/42-get_next_line">get_next_line</a> · <a href="https://github.com/diegomontanari/42-CPP">C++ modules</a></td></tr>
-<tr><td><b>Algorithms</b></td><td><a href="https://github.com/diegomontanari/42-Push_swap">push_swap</a> · <a href="https://github.com/diegomontanari/42-fractol">fract-ol</a> · <a href="https://github.com/diegomontanari/42-miniRT">miniRT</a></td></tr>
-<tr><td><b>Systems</b></td><td><a href="https://github.com/diegomontanari/42-minishell">minishell</a> · <a href="https://github.com/diegomontanari/42-philosophers">philosophers</a> · <a href="https://github.com/diegomontanari/42-minitalk">minitalk</a> · <a href="https://github.com/diegomontanari/42-NetPractice">NetPractice</a> · <a href="https://github.com/diegomontanari/42-Born2beRoot">Born2beRoot</a></td></tr>
-<tr><td><b>Exams</b></td><td><a href="https://github.com/diegomontanari/42-Exam02">Exam 02</a> · <a href="https://github.com/diegomontanari/42-Exam03">Exam 03</a> · <a href="https://github.com/diegomontanari/42-exam04">Exam 04</a></td></tr>
+<tr><td><b>Foundations</b></td><td><a href="https://github.com/diegomontanari-42/42-libft">libft</a> · <a href="https://github.com/diegomontanari-42/42-ft_printf">ft_printf</a> · <a href="https://github.com/diegomontanari-42/42-get_next_line">get_next_line</a> · <a href="https://github.com/diegomontanari-42/42-CPP">C++ modules</a></td></tr>
+<tr><td><b>Algorithms</b></td><td><a href="https://github.com/diegomontanari-42/42-Push_swap">push_swap</a> · <a href="https://github.com/diegomontanari-42/42-fractol">fract-ol</a> · <a href="https://github.com/diegomontanari/42-miniRT">miniRT</a></td></tr>
+<tr><td><b>Systems</b></td><td><a href="https://github.com/diegomontanari-42/42-minishell">minishell</a> · <a href="https://github.com/diegomontanari-42/42-philosophers">philosophers</a> · <a href="https://github.com/diegomontanari-42/42-minitalk">minitalk</a> · <a href="https://github.com/diegomontanari-42/42-NetPractice">NetPractice</a> · <a href="https://github.com/diegomontanari-42/42-Born2beRoot">Born2beRoot</a></td></tr>
+<tr><td><b>Exams</b></td><td><a href="https://github.com/diegomontanari-42/42-Exam02">Exam 02</a> · <a href="https://github.com/diegomontanari-42/42-Exam03">Exam 03</a> · <a href="https://github.com/diegomontanari-42/42-exam04">Exam 04</a></td></tr>
 </table>
 
 ## Stack
