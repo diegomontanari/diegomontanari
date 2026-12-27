@@ -8,8 +8,6 @@ I study software engineering at [42 Roma](https://42roma.it/), build projects an
 - **Won a prize** at [HackRome 2026](https://diegomontanari.com/2026/07/29/abbiamo-vinto-un-hackathon-hackrome-2026/) with an AI health assistant built in eight hours
 - **Press-accredited** at [AI Festival 2024](https://diegomontanari.com/2024/12/14/2-giorni-da-accredito-stampa-allai-festival-2024/), where I interviewed dozens of experts
 
-Let's talk: [LinkedIn](https://www.linkedin.com/in/diego-montanari-b71772294/) · [YouTube](https://www.youtube.com/@diego.montanari)
-
 ## Projects
 
 **[Open Interoperable Context](https://github.com/diegomontanari/open-interoperable-context)**: change the AI agent, keep the context. A folder of Markdown files and a short protocol that let any agent pick up where the last one stopped.
