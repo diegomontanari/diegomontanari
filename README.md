@@ -29,6 +29,8 @@ Let's talk: [LinkedIn](https://www.linkedin.com/in/diego-montanari-b71772294/) Â
 
 <br>
 
+<img src="https://raw.githubusercontent.com/diegomontanari/diegomontanari/output/stats.svg" width="100%" alt="Contributions, public projects and languages of my code, updated every night">
+
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diegomontanari/diegomontanari/output/snake-dark.svg">
 <img src="https://raw.githubusercontent.com/diegomontanari/diegomontanari/output/snake.svg" width="100%" alt="A snake eating my GitHub contributions">
