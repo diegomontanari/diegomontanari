@@ -12,6 +12,8 @@ Let's talk: [LinkedIn](https://www.linkedin.com/in/diego-montanari-b71772294/) Â
 
 ## Projects
 
+**[Open Interoperable Context](https://github.com/diegomontanari/open-interoperable-context)**: change the AI agent, keep the context. A folder of Markdown files and a short protocol that let any agent pick up where the last one stopped.
+
 **[42 Common Core](https://github.com/diegomontanari/42-Common-Core)**: everything I built at 42 Roma, circle by circle, from a C library to a ray tracer.
 
 <table>
