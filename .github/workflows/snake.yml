@@ -1,4 +1,4 @@
-name: Contribution snake
+name: Contribution snake and stats
 
 on:
   schedule:
@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - .github/workflows/snake.yml
+      - .github/stats/**
 
 permissions:
   contents: write
@@ -16,6 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      # v4.2.2
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+
       # v3.5.0
       - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
         with:
@@ -24,13 +28,20 @@ jobs:
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
 
+      - name: Draw the stats card
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/stats/stats.py "$RUNNER_TEMP/stats.svg"
+
       # The images live alone on the "output" branch, so main stays clean
       - name: Publish the images
         env:
           TOKEN: ${{ github.token }}
         run: |
-          cd dist
+          mkdir "$RUNNER_TEMP/out"
+          cp dist/snake.svg dist/snake-dark.svg "$RUNNER_TEMP/stats.svg" "$RUNNER_TEMP/out"
+          cd "$RUNNER_TEMP/out"
           git init -q -b output
-          git add snake.svg snake-dark.svg
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update snake"
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update snake and stats"
           git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
