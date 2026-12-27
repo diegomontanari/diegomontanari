@@ -2,14 +2,13 @@
 
 # Hi, I'm Diego
 
-**I think big, from books to projects.**
+I study software engineering at [42 Roma](https://42roma.it/), build projects and [write about](https://diegomontanari.com/) what I learn along the way.
 
-- Computer science student at **42 Roma**, a programming school with no teachers
-- Building **[TimeWise](https://timewise-landing-v2.vercel.app/v2)**, an app against screen addiction
-- Won a prize at **[HackRome 2026](https://diegomontanari.com/2026/07/29/abbiamo-vinto-un-hackathon-hackrome-2026/)** with an AI health agent built in eight hours
-- Interested in entrepreneurship, philosophy and engineering
-- I write about what I learn and build on **[diegomontanari.com](https://diegomontanari.com/)**
-- I want to connect with visionaries, creatives and driven people: [LinkedIn](https://www.linkedin.com/in/diego-montanari-b71772294/) · [YouTube](https://www.youtube.com/@diego.montanari)
+- **Selected** for the first edition of Sapienza Startup Academy
+- **Won a prize** at [HackRome 2026](https://diegomontanari.com/2026/07/29/abbiamo-vinto-un-hackathon-hackrome-2026/) with an AI health assistant built in eight hours
+- **Press-accredited** at [AI Festival 2024](https://diegomontanari.com/2024/12/14/2-giorni-da-accredito-stampa-allai-festival-2024/), where I interviewed dozens of experts
+
+Let's talk: [LinkedIn](https://www.linkedin.com/in/diego-montanari-b71772294/) · [YouTube](https://www.youtube.com/@diego.montanari)
 
 ## Foundations
 
