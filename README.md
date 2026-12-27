@@ -1,4 +1,4 @@
-![Pixel art room with Super Mario characters and someone coding on GitHub](supermariogithubsffondo.gif)
+![Diego Montanari, next to a Julia fractal moving slowly](img/header.webp)
 
 # Hi, I'm Diego
 
